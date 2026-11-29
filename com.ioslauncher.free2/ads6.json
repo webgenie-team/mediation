@@ -2,22 +2,22 @@
     "status": 0,
     "msg": "",
     "data": {
-        "1": ["tp"],
-        "2": ["tp"],
-        "6": ["tp"],
-        "100": ["tp"],
+        "1": ["admob"],
+        "2": ["admob"],
+        "6": ["admob"],
+        "100": ["admob"],
         "adid": {
             "1": {
-                "tp": "D0D0AAA4DFABFF08D0FDD25A1817A012"
+                "admob": "ca-app-pub-3940256099942544/2247696110"
             },
             "2": {
-                "tp": "D0D0AAA4DFABFF08D0FDD25A1817A012"
+                "admob": "ca-app-pub-3940256099942544/2247696110"
             },
             "6": {
-                "tp": "D0D0AAA4DFABFF08D0FDD25A1817A012"
+                "admob": "ca-app-pub-3940256099942544/2247696110"
             },
             "100": {
-                "tp": "DA90E15E444ECBCC08C1AF28BE64AA87"
+                "admob": "ca-app-pub-3940256099942544/1033173712"
             }
         }
     }
