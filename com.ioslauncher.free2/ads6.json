@@ -5,20 +5,6 @@
         "1": ["tp"],
         "2": ["tp"],
         "6": ["tp"],
-        "100": ["tp"],
-        "adid": {
-            "1": {
-                "tp": "D0D0AAA4DFABFF08D0FDD25A1817A012"
-            },
-            "2": {
-                "tp": "D0D0AAA4DFABFF08D0FDD25A1817A012"
-            },
-            "6": {
-                "tp": "D0D0AAA4DFABFF08D0FDD25A1817A012"
-            },
-            "100": {
-                "tp": "DA90E15E444ECBCC08C1AF28BE64AA87"
-            }
-        }
+        "100": ["tp"]
     }
 }
